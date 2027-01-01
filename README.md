@@ -181,6 +181,13 @@ pytest -v
 python -m build
 ```
 
+## Architecture Guides & Interactive Simulators
+
+- **Hybrid BM25 + Vector + Graph RAG Guide:** [Architecting hybrid RAG: combining BM25, HNSW vectors, SQL filters and Cypher graphs](https://blogs.originchaindb.com/hybrid-bm25-vector-sql-and-graph-rag-architecture/)
+- **Graph + Relational OLTP Guide:** [Unifying graph traversals and relational OLTP: running Bolt, OpenCypher and SQL together](https://blogs.originchaindb.com/unifying-graph-databases-and-relational-oltp-for-ai/)
+- **Interactive Recall & Sync-Drift Simulator:** [Four stitched databases vs. one unified multimodal engine](https://blogs.originchaindb.com/four-databases-vs-unified-multimodal-simulator/)
+- **Zero-Signup Browser Playground:** [Try Hybrid RRF & OpenCypher live](https://originchaindb.com/playground/?preset=hybrid-rrf&src=github-llamaindex)
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
